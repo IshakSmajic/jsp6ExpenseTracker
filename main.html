@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Expense Tracker</title>
+</head>
+<body>
+    <div id="totalsContainer">
+        <div id="totalIncomeContainer">Income: 0.00</div>
+        <div id="totalExpenseContainer">Expense: 0.00</div>
+        <div id="netBalanceContainer">Balance: 0.00</div>
+    </div>
+
+    <div id="inputFieldsContainer">
+        <input type="text" id="description" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+        <button id="addButton">Add</button>
+        <button onclick="resetRecords()">Reset</button>
+        <button onclick="sortRecords()">Sort by Amount</button>
+        <select id="filterType" onchange="filterRecords()">
+            <option value="All">All</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+    </div>
+
+    <div id="listOfTransactionsContainer">
+        <h2>List of Transactions</h2><br>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
